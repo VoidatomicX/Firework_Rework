@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "firework_rework",
+  "version": "${version}",
+  "name": "Firework_Rework",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/firework_rework/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "arsenal.firework_rework.client.Firework_reworkDataGenerator"
+    ],
+    "client": [
+      "arsenal.firework_rework.client.Firework_reworkClient"
+    ],
+    "main": [
+      "arsenal.firework_rework.Firework_rework"
+    ]
+  },
+  "mixins": [
+    "firework_rework.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
