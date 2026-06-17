@@ -4,6 +4,7 @@
   "package": "arsenal.firework_rework.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
+    "PlayerAirMovementMixin"
   ],
   "client": [
   ],
